@@ -1,0 +1,10 @@
+2.
+Your Eureka Server IS the registry, so:
+
+It does not need to fetch any registry
+
+It already owns the registry
+
+
+3.
+“Do NOT register yourself as a client inside Eureka.”
